@@ -1,0 +1,10 @@
+{
+  "description": "Connects families in Giza and Cairo with trusted home nursing care through easy WhatsApp booking, service details, offers, and bilingual support.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

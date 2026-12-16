@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-surface: var(--card);
+  --color-hero: var(--hero);
+  --color-mint: var(--highlight);
+  --color-highlight: var(--highlight);
+  --color-ink: var(--text);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--primary);
+  --color-primary: var(--primary);
+  --color-gold: var(--gold);
+  --color-whatsapp: var(--whatsapp);
+  --color-book: var(--whatsapp);
+  --color-book-hover: var(--whatsapp-hover);
+  --color-book-ink: var(--whatsapp-ink);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-shadow: var(--shadow);
+  --color-error: var(--error);
+}
+
+@layer base {
+  :root {
+    --page: #FBFCFF;
+    --card: #FFFFFF;
+    --hero: #EEF5FC;
+    --highlight: #E5EEFA;
+    --text: #0F1F3D;
+    --muted: #435571;
+    --primary: #1D3A78;
+    --gold: #A97A1F;
+    --whatsapp: #0B7748;
+    --whatsapp-hover: #09603b;
+    --whatsapp-ink: #ffffff;
+    --line: #d8e3f1;
+    --line-strong: #7889a8;
+    --shadow: #1d3a780d;
+    --error: #a32b3b;
+  }
+
+  :root.dark {
+    --page: #0E1A33;
+    --card: #16264A;
+    --hero: #112042;
+    --highlight: #213660;
+    --text: #EFF3FA;
+    --muted: #B9C6DC;
+    --primary: #A5C3F5;
+    --gold: #E2B963;
+    --whatsapp: #55CB8C;
+    --whatsapp-hover: #79dea5;
+    --whatsapp-ink: #102a1e;
+    --line: #31466f;
+    --line-strong: #7b93bf;
+    --shadow: #05102b55;
+    --error: #ffadb4;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: Inter, system-ui, sans-serif;
+    scroll-behavior: smooth;
+    background: var(--color-page);
+  }
+
+  html[lang='ar'] {
+    font-family: Cairo, system-ui, sans-serif;
+  }
+
+  :root.dark {
+    color-scheme: dark;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
